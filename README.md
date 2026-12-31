@@ -55,9 +55,10 @@ GitHub: anand969666
 ## 📸 Screenshots
 
 ### Home
-
+![Home](screenshots/home.png)
 
 ### Growth
-
+![Growth](screenshots/growth.png)
 
 ### Live Followers
+![Live Followers](screenshots/followers.png)
