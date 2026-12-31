@@ -51,4 +51,13 @@ Open http://localhost:3000
 
 B.Tech CSE Student
 
-GitHub: anand969666
+GitHub: anand969666 
+## 📸 Screenshots
+
+### Home
+
+
+### Growth
+
+
+### Live Followers
